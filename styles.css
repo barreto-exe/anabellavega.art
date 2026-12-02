@@ -1,0 +1,181 @@
+/* Hallmark · shape: Portfolio Grid (swapped from Conversational FAQ: the material is the work itself, 9 photographs and 3 films; the questions live on in Encargos) · genre: editorial · theme: Studio (deal 3/3, seed portafolio-artista-stica-venezolana-5a63·20eb9677·2026-12-02·r0) · job: hire · draw: 95e4e5
+ * hero: Poster (swapped from Corridor: the user asked for the night stage photograph to lead) · second hero: the comb video, by request · nav: edge-aligned (swapped from search-led: four destinations, nothing to search) · footer: mast (swapped from index columns: no sitemap) · imagery: photographs, the artist's own 9 + films 3, posters captured from the films · signature: the night stage photograph full-bleed, then the brush on the rooster's comb as a second hero
+ * axes: light/roman-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R5 V4 · weakest: P, a deliberately neutral frame argues little by itself; the night photograph and the comb film carry the argument, the paper stays quiet so the artist can redirect it */
+/* Hallmark · answered F4 · the hero and the close repeat one action, WhatsApp, the only way to hire her */
+@import url("./tokens.css");
+@import url("./base.css");
+
+:root {
+  --nav-h: 72px;
+  --scrim: color-mix(in oklab, var(--color-ink) 74%, transparent);
+  --scrim-soft: color-mix(in oklab, var(--color-ink) 0%, transparent);
+  --on-photo-rule: color-mix(in oklab, var(--color-paper) 55%, transparent);
+  --on-photo-hover: color-mix(in oklab, var(--color-paper) 14%, transparent);
+  --tick: linear-gradient(var(--color-mark), var(--color-mark));
+}
+
+/* ---------- Shared ---------- */
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + var(--space-lg)); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.grid12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); }
+h2, h3 { color: var(--color-ink); font-optical-sizing: auto; }
+.lead { color: var(--color-ink-2); }
+
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+
+/* The proof ground: dot grid, only on nav and footer */
+.proof { background-color: var(--color-paper); background-image: radial-gradient(circle at 1px 1px, var(--color-dot) 1px, transparent 1.4px); background-size: var(--space-lg) var(--space-lg); }
+
+/* Printed controls */
+.btn { position: relative; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-lg); border: var(--rule-hair) solid var(--color-ink); border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font: 500 var(--text-md)/1 var(--font-body); white-space: nowrap; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn::after { content: ""; position: absolute; inset: var(--space-3xs); border: var(--rule-hair) solid var(--color-mark); border-radius: 1px; pointer-events: none; }
+.btn:hover { background: var(--color-paper-2); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.btn:disabled { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: color-mix(in oklab, var(--color-accent) 86%, var(--color-ink)); }
+.btn--on-photo { border-color: var(--color-paper); color: var(--color-paper); }
+.btn--on-photo::after { border-color: var(--on-photo-rule); }
+.btn--on-photo:hover { background: var(--on-photo-hover); }
+.btn--on-photo:focus-visible { outline-color: var(--color-paper); }
+.btn--small { min-height: 44px; padding: 0 var(--space-md); font-size: var(--text-sm); background: var(--color-paper-hi); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
+
+.textlink { font-weight: 500; text-decoration-color: var(--color-rule); text-decoration-thickness: 1px; transition: text-decoration-color var(--dur-short) var(--ease-out); }
+.textlink:hover { text-decoration-color: var(--color-accent); }
+
+@media (prefers-reduced-motion: reduce) { .btn, .textlink { transition: none; } .btn:active { transform: none; } }
+
+/* ---------- Prints: every piece crop-marked like a proof ---------- */
+.work { margin: 0; }
+.print { position: relative; display: block; --l: var(--space-xs); --o: var(--space-sm); }
+.print::before { content: ""; position: absolute; inset: calc(-1 * var(--o)); z-index: 3; pointer-events: none;
+  background:
+    var(--tick) left 0 top var(--o) / var(--l) 1px no-repeat, var(--tick) left var(--o) top 0 / 1px var(--l) no-repeat,
+    var(--tick) right 0 top var(--o) / var(--l) 1px no-repeat, var(--tick) right var(--o) top 0 / 1px var(--l) no-repeat,
+    var(--tick) left 0 bottom var(--o) / var(--l) 1px no-repeat, var(--tick) left var(--o) bottom 0 / 1px var(--l) no-repeat,
+    var(--tick) right 0 bottom var(--o) / var(--l) 1px no-repeat, var(--tick) right var(--o) bottom 0 / 1px var(--l) no-repeat; }
+a.print:hover { --color-mark: var(--color-accent); }
+a.print:focus-visible { outline: 2px solid var(--color-focus); outline-offset: var(--space-md); }
+.frame { display: block; position: relative; overflow: hidden; border-radius: var(--radius-card); background: var(--color-paper-2); }
+.frame > img, .frame > video { outline: 1px solid color-mix(in oklab, var(--color-ink) 8%, transparent); outline-offset: -1px; }
+.film > video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.work figcaption { margin-top: var(--space-md); font-size: var(--text-sm); line-height: 1.45; color: var(--color-muted); }
+.work figcaption b { display: block; font-size: var(--text-md); font-weight: 500; color: var(--color-ink); }
+.loop-toggle { position: absolute; right: var(--space-sm); bottom: var(--space-sm); z-index: 4; }
+html:not(.js) .loop-toggle { display: none; }
+@media (prefers-reduced-motion: reduce) { .loop-toggle { display: none; } }
+
+/* ---------- Lightbox: native dialog ---------- */
+.frame-open { position: absolute; inset: 0; z-index: 3; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.frame-open:focus-visible { outline: 2px solid var(--color-focus); outline-offset: var(--space-md); }
+a.print { cursor: zoom-in; }
+.lightbox { width: min(92vw, 70rem); max-height: 94dvh; padding: var(--space-md); border: 0; border-radius: var(--radius-card); background: var(--color-paper); color: var(--color-ink); }
+.lightbox::backdrop { background: color-mix(in oklab, var(--color-ink) 88%, transparent); }
+.lightbox__bar { display: flex; justify-content: flex-end; margin-bottom: var(--space-sm); }
+.lightbox__media > img, .lightbox__media > video { width: auto; max-width: 100%; max-height: calc(94dvh - 10rem); margin-inline: auto; object-fit: contain; }
+.lightbox__caption { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); text-align: center; }
+.lightbox__caption b { display: block; font-size: var(--text-md); font-weight: 500; color: var(--color-ink); }
+.lightbox__caption:empty { display: none; }
+
+/* ---------- Nav ---------- */
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); height: var(--nav-h); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.nav__bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); height: 100%; }
+.wordmark { font-family: var(--font-display); font-size: var(--text-title); letter-spacing: -0.005em; line-height: 1; text-decoration: none; white-space: nowrap; }
+.nav__links { display: flex; align-items: center; gap: var(--space-xl); margin: 0; padding: 0; list-style: none; }
+.nav__links a:not(.btn) { font-size: var(--text-sm); font-weight: 500; text-decoration: none; }
+.nav__links a:not(.btn):hover { text-decoration: underline; text-decoration-color: var(--color-accent); }
+.nav__menu { display: none; position: relative; }
+.nav__menu > summary { list-style: none; }
+.nav__menu > summary::-webkit-details-marker { display: none; }
+.nav__menu ul { position: absolute; right: 0; top: calc(100% + var(--space-xs)); z-index: var(--z-dropdown); min-width: 15rem; margin: 0; padding: var(--space-xs); list-style: none; background: var(--color-paper-hi); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.nav__menu ul a { display: flex; align-items: center; min-height: 48px; padding-inline: var(--space-sm); font-weight: 500; text-decoration: none; }
+.nav__menu ul a:hover { background: var(--color-paper-2); }
+
+/* ---------- Hero: the night stage, full-bleed ---------- */
+.hero { position: relative; isolation: isolate; display: grid; align-items: end; min-height: calc(100dvh - var(--nav-h)); background: var(--color-ink); color: var(--color-paper); }
+.hero__photo { position: absolute; inset: 0; z-index: 0; background: var(--color-ink); color: var(--color-paper); }
+.hero__photo > img { object-position: 50% 60%; }
+.hero__photo::after { content: ""; position: absolute; inset: 0; z-index: 2; background: linear-gradient(to right, var(--scrim) 0%, var(--scrim-soft) 58%), linear-gradient(to top, var(--scrim) 0%, var(--scrim-soft) 45%); }
+.hero__inner { position: relative; z-index: 3; display: grid; justify-items: start; gap: var(--space-lg); padding-block: var(--space-3xl) var(--space-2xl); }
+.hero h1 { max-width: 8ch; font-size: clamp(3.5rem, 8vw, 7.5rem); line-height: 0.96; color: var(--color-paper); }
+.hero .lead { color: var(--color-paper); max-width: 34ch; }
+.hero .actions { margin-top: var(--space-xs); }
+
+/* ---------- Second hero: the comb ---------- */
+/* Sections part by the top padding of the next one only, so gaps never double */
+/* The text sits left; the finished rooster rests on the film's lower-left corner, a print laid on top */
+.gallo { padding-top: var(--section-gap); padding-bottom: var(--space-2xl); }
+.gallo__grid { grid-template-rows: 1fr auto auto 1fr; row-gap: var(--space-lg); }
+.gallo__text { display: contents; }
+.gallo__text > h2 { grid-column: 1 / 6; grid-row: 2; }
+.gallo__text > .lead { grid-column: 1 / 6; grid-row: 3; }
+.gallo__film { grid-column: 7 / 13; grid-row: 1 / 5; margin: 0; }
+.gallo__done { grid-column: 1 / 7; grid-row: 3 / 5; justify-self: end; align-self: end; position: relative; z-index: 5; width: clamp(10rem, 18vw, 16rem); margin: 0 calc(-1 * (var(--space-3xl) + var(--space-2xl))) calc(-1 * var(--space-2xl)) 0; padding: var(--space-xs) var(--space-xs) var(--space-sm); background: var(--color-paper-hi); box-shadow: var(--shadow-sheet); }
+.gallo__done .print::before { display: none; }
+.gallo__done figcaption { margin-top: var(--space-xs); }
+
+/* ---------- Encargos ---------- */
+.encargos { margin-top: var(--section-gap); padding-block: var(--section-gap-s); background: var(--color-paper-2); }
+.encargos__title { grid-column: 1 / 5; align-self: start; }
+.qa { grid-column: 6 / 13; margin: 0; padding: 0; list-style: none; border-top: var(--rule-hair) solid var(--color-ink); }
+.qa li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-lg) var(--gap-columns); padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.qa h3 { font-size: var(--text-title); }
+.qa p { color: var(--color-ink-2); }
+
+/* ---------- Obra: natural proportions, nothing cropped ---------- */
+.obra { padding-top: var(--section-gap); }
+.obra__title { margin-bottom: var(--space-2xl); }
+.works { columns: 3; column-gap: var(--space-2xl); }
+.works > .work { break-inside: avoid; padding-top: var(--space-sm); margin-bottom: var(--space-2xl); }
+
+/* ---------- Statement ---------- */
+.about { padding-top: var(--section-gap-s); }
+.about .container::before { content: ""; display: block; margin-bottom: var(--section-gap-s); border-top: var(--rule-hair) solid var(--color-rule); }
+.statement { max-width: 25ch; font-size: var(--text-display); line-height: 1.02; }
+.about__more { margin-top: var(--space-xl); }
+
+/* ---------- En vivo ---------- */
+.vivo { padding-top: var(--section-gap-l); }
+.vivo__grid { align-items: end; row-gap: var(--space-xl); }
+.vivo__text { grid-column: 1 / 5; align-self: center; display: grid; gap: var(--space-lg); justify-items: start; }
+.vivo__film { grid-column: 5 / 9; }
+.vivo__photo { grid-column: 9 / 13; }
+
+/* ---------- Footer: the close and the mast ---------- */
+.foot { margin-top: var(--section-gap); padding-block: var(--section-gap-s) var(--space-xl); border-top: var(--rule-hair) solid var(--color-ink); }
+.foot__close { display: grid; gap: var(--space-lg); justify-items: start; }
+.foot__close .actions { margin-top: var(--space-xs); }
+.mast { margin-top: var(--section-gap-s); font-family: var(--font-display); font-size: min(13.2vw, 11.5rem); line-height: 0.9; letter-spacing: -0.03em; white-space: nowrap; color: var(--color-ink); }
+.foot__legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--space-xs) var(--space-lg); margin-top: var(--space-lg); padding-top: var(--space-md); border-top: var(--rule-hair) solid var(--color-ink); font-size: var(--text-sm); color: var(--color-muted); }
+
+/* ---------- Under 60rem: everything stacks in reading order ---------- */
+@media (max-width: 60rem) {
+  :root { --nav-h: 64px; }
+  .nav__links { display: none; }
+  .nav__menu { display: block; }
+  .hero { min-height: calc(100svh - var(--nav-h)); }
+  .hero__photo > img { object-position: 58% 50%; }
+  .hero__photo::after { background: linear-gradient(to top, var(--scrim) 0%, var(--scrim) 22%, var(--scrim-soft) 62%); }
+  .gallo__text, .gallo__film, .encargos__title, .qa, .vivo__text { grid-column: 1 / -1; }
+  .gallo__grid { grid-template-rows: none; }
+  .gallo__text > h2, .gallo__text > .lead { grid-column: 1 / -1; }
+  .gallo__text > h2 { grid-row: 1; }
+  .gallo__text > .lead { grid-row: 2; }
+  /* The finished rooster rests on the film's lower corner, like a print laid on top */
+  .gallo__film { grid-row: 3; }
+  .gallo__done { grid-column: 1 / -1; grid-row: 3; justify-self: start; width: min(44%, 13rem); margin: 0 0 calc(-1 * var(--space-2xl)) calc(-1 * var(--space-2xs)); }
+  .qa { margin-top: var(--space-xl); }
+  .works { columns: 2; column-gap: var(--space-xl); }
+  .vivo__film { grid-column: 1 / 7; }
+  .vivo__photo { grid-column: 7 / 13; }
+}
+@media (max-width: 40rem) {
+  .qa li { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+  .works { columns: 1; }
+  .vivo__film, .vivo__photo { grid-column: 1 / -1; }
+  .actions .btn { flex: 1 1 auto; }
+}

@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anabella Vega, artista visual</title>
+  <meta name="description" content="Cuadros, murales y pintura en vivo de Anabella Vega, artista visual en Venezuela.">
+  <link rel="canonical" href="https://anabellavega.art/">
+  <!-- Vista previa al compartir (WhatsApp, Instagram, Facebook, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anabellavega.art/">
+  <meta property="og:site_name" content="Anabella Vega">
+  <meta property="og:title" content="Anabella Vega, artista visual">
+  <meta property="og:description" content="Cuadros, murales y pintura en vivo desde Venezuela.">
+  <meta property="og:image" content="https://anabellavega.art/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Anabella pintando de noche en una tarima, bajo un árbol con lámparas">
+  <meta property="og:locale" content="es_VE">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav proof">
+    <div class="container nav__bar">
+      <a class="wordmark" href="#main" aria-label="Anabella Vega, inicio">Anabella Vega</a>
+      <ul class="nav__links">
+        <li><a href="#obra">Obra</a></li>
+        <li><a href="#en-vivo">En vivo</a></li>
+        <li><a href="#encargos">Encargos</a></li>
+        <li><a class="btn" href="https://wa.link/139pm4">Escríbeme</a></li>
+      </ul>
+      <details class="nav__menu">
+        <summary class="btn">Menú</summary>
+        <ul>
+          <li><a href="#obra">Obra</a></li>
+          <li><a href="#en-vivo">En vivo</a></li>
+          <li><a href="#encargos">Encargos</a></li>
+          <li><a href="https://wa.link/139pm4">Escríbeme por WhatsApp</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero: la foto nocturna de la tarima -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__photo" data-slot="hero" data-alt="Anabella pintando de noche en una tarima, bajo un árbol con lámparas">
+        <img src="img/hero-tarima-noche.jpg" width="2554" height="3405" alt="Anabella pinta de noche en una tarima de madera, bajo un árbol con lámparas de mimbre, entre velas y flores rojas" fetchpriority="high">
+      </div>
+      <div class="container hero__inner">
+        <h1 id="hero-title">Anabella Vega</h1>
+        <p class="lead">Cuadros, murales y pintura en vivo desde Venezuela.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://wa.link/139pm4">Escríbeme por WhatsApp</a>
+          <a class="btn btn--on-photo" href="#obra">Ver la obra</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Segundo hero: el video de la cresta del gallo -->
+    <section class="gallo" aria-labelledby="gallo-title">
+      <div class="container grid12 gallo__grid">
+        <div class="gallo__text">
+          <h2 id="gallo-title">La cresta, pincelada a pincelada</h2>
+          <p class="lead">Así se pintó el gallo de 2025, punto a punto.</p>
+          <figure class="work gallo__done">
+            <a class="print" href="img/gallo.jpg">
+              <span class="frame" data-slot="gallo" data-alt="El gallo terminado" style="aspect-ratio: 1284 / 1508">
+                <img src="img/gallo.jpg" width="1284" height="1508" alt="Gallo de plumas azules, verdes y naranjas con cresta roja, firmado en 2025" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Gallo</b> Terminado, 2025</figcaption>
+          </figure>
+        </div>
+        <figure class="gallo__film" data-loop>
+          <div class="print">
+            <div class="frame film" style="aspect-ratio: 720 / 846">
+              <video src="video/gallo-cresta.mp4" poster="img/poster-gallo-cresta.jpg" width="720" height="846" muted loop playsinline controls preload="metadata" aria-label="Pincel fino pintando los detalles blancos de la cresta roja del gallo"></video>
+            </div>
+            <button class="btn btn--small loop-toggle" type="button" data-loop-toggle>Pausa</button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Encargos: lo que la gente pregunta -->
+    <section class="encargos" id="encargos" aria-labelledby="encargos-title">
+      <div class="container grid12">
+        <h2 id="encargos-title" class="encargos__title">Lo que puedes encargarme</h2>
+        <ul class="qa">
+          <li>
+            <h3>¿Pintas en vivo en mi evento?</h3>
+            <p>Sí. Pinto frente a tus invitados mientras el evento sucede.</p>
+          </li>
+          <li>
+            <h3>¿Puedo encargarte un cuadro?</h3>
+            <p>Sí. Cuéntame la idea, el tamaño y dónde va a vivir.</p>
+          </li>
+          <li>
+            <h3>¿Haces murales?</h3>
+            <p>Sí. Mándame una foto de la pared y lo conversamos.</p>
+          </li>
+          <li>
+            <h3>¿Y arte digital?</h3>
+            <p>También: ilustración y lettering para imprimir o compartir.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Obra: la galería, cada pieza en su proporción real -->
+    <section class="obra" id="obra" aria-labelledby="obra-title">
+      <div class="container">
+        <h2 id="obra-title" class="obra__title">Corazones, mangos, selvas y flores</h2>
+        <div class="works">
+          <figure class="work">
+            <a class="print" href="img/selva.jpg">
+              <span class="frame" data-slot="obra-1" data-alt="Cuadro de selva" style="aspect-ratio: 1440 / 1799">
+                <img src="img/selva.jpg" width="1440" height="1799" alt="Cuadro de fondo negro con guacamaya, tucán, colibríes y hojas tropicales" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Selva</b> Cuadro sobre fondo negro</figcaption>
+          </figure>
+          <figure class="work">
+            <a class="print" href="img/corazon-flores.jpg">
+              <span class="frame" data-slot="obra-2" data-alt="Cuadro corazón con flores" style="aspect-ratio: 1440 / 1736">
+                <img src="img/corazon-flores.jpg" width="1440" height="1736" alt="Lienzo rosado con un corazón rojo del que brotan flores, y una frase escrita a mano" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Corazón con flores</b> Cuadro</figcaption>
+          </figure>
+          <figure class="work" data-loop>
+            <div class="print">
+              <div class="frame film" style="aspect-ratio: 720 / 1280">
+                <video src="video/cristo.mp4" poster="img/poster-cristo.jpg" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="Recorrido por un cuadro de Cristo con los brazos abiertos bajo un cielo con aves"></video>
+              </div>
+              <button class="btn btn--small loop-toggle" type="button" data-loop-toggle>Pausa</button>
+            </div>
+            <figcaption><b>Cristo</b> Cuadro, en video</figcaption>
+          </figure>
+          <figure class="work">
+            <a class="print" href="img/mangos.jpg">
+              <span class="frame" data-slot="obra-3" data-alt="Cuadro redondo de mangos" style="aspect-ratio: 1 / 1">
+                <img src="img/mangos.jpg" width="3024" height="3024" alt="Lienzo redondo con tres mangos colgando sobre un fondo azul de pinceladas en remolino" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Mangos</b> Lienzo redondo</figcaption>
+          </figure>
+          <figure class="work">
+            <a class="print" href="img/suenos-digital.jpg">
+              <span class="frame" data-slot="obra-4" data-alt="Pieza de arte digital" style="aspect-ratio: 1440 / 1795">
+                <img src="img/suenos-digital.jpg" width="1440" height="1795" alt="Ramo de flores en crayón sobre azul con la frase que tus sueños siempre se hagan realidad" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Que tus sueños se hagan realidad</b> Arte digital</figcaption>
+          </figure>
+          <figure class="work">
+            <a class="print" href="img/flores-crayon.jpg">
+              <span class="frame" data-slot="obra-5" data-alt="Ramo en crayón" style="aspect-ratio: 1440 / 1800">
+                <img src="img/flores-crayon.jpg" width="1440" height="1800" alt="Dibujo en crayón de un ramo de flores fucsias, rosadas y amarillas sobre fondo azul, junto a los crayones" loading="lazy">
+              </span>
+            </a>
+            <figcaption><b>Ramo</b> Crayón sobre papel, 2024</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Una frase -->
+    <section class="about" aria-labelledby="about-title">
+      <div class="container">
+        <h2 id="about-title" class="statement">Pinto en lienzo, en papel, en paredes y frente a la gente.</h2>
+        <p class="about__more"><a class="textlink" href="https://www.instagram.com/anabellavega.art/">Sígueme en Instagram, @anabellavega.art</a></p>
+      </div>
+    </section>
+
+    <!-- En vivo: el lienzo colectivo -->
+    <section class="vivo" id="en-vivo" aria-labelledby="vivo-title">
+      <div class="container grid12 vivo__grid">
+        <div class="vivo__text">
+          <h2 id="vivo-title">Un lienzo que pinta el público</h2>
+          <p class="lead">En este evento, la gente pintó conmigo. Así quedó.</p>
+          <p><a class="textlink" href="https://wa.link/139pm4">Llévame a tu evento</a></p>
+        </div>
+        <figure class="work vivo__film" data-loop>
+          <div class="print">
+            <div class="frame film" style="aspect-ratio: 720 / 1280">
+              <video src="video/lienzo-colectivo.mp4" poster="img/poster-lienzo-colectivo.jpg" width="720" height="1280" muted loop playsinline controls preload="none" aria-label="Invitados de un evento nocturno pintan juntos un lienzo con las palabras qué piensas, ves, sientes"></video>
+            </div>
+            <button class="btn btn--small loop-toggle" type="button" data-loop-toggle>Pausa</button>
+          </div>
+          <figcaption><b>Durante</b> El público pinta</figcaption>
+        </figure>
+        <figure class="work vivo__photo">
+          <a class="print" href="img/que-piensas.jpg">
+            <span class="frame" data-slot="vivo" data-alt="El lienzo colectivo terminado" style="aspect-ratio: 1440 / 1799">
+              <img src="img/que-piensas.jpg" width="1440" height="1799" alt="El lienzo terminado en un caballete: un rostro azul, un corazón y la pregunta qué piensas, ves, sientes" loading="lazy">
+            </span>
+          </a>
+          <figcaption><b>Al final</b> ¿Qué piensas, ves, sientes?</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot proof" id="contacto">
+    <div class="container">
+      <div class="foot__close">
+        <h2>¿Pintamos algo juntos?</h2>
+        <p class="lead">Cuéntame la idea, la fecha o la pared.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://wa.link/139pm4">Escríbeme por WhatsApp</a>
+          <a class="btn" href="https://www.instagram.com/anabellavega.art/">Instagram</a>
+        </div>
+      </div>
+      <p class="mast" aria-hidden="true">Anabella Vega</p>
+      <div class="foot__legal">
+        <p>© 2026 Anabella Vega. Obra y fotografías de la artista.</p>
+        <p>Venezuela</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Obra en grande">
+    <form method="dialog" class="lightbox__bar"><button class="btn btn--small" type="submit" autofocus>Cerrar</button></form>
+    <div class="lightbox__media"></div>
+    <p class="lightbox__caption"></p>
+  </dialog>
+
+  <script>
+    // Lightbox: photos and videos open in a modal instead of a new tab (the link stays as the no-script fallback).
+    const box = document.querySelector('.lightbox'), media = box.querySelector('.lightbox__media'), cap = box.querySelector('.lightbox__caption');
+    const open = (node, fig) => { media.replaceChildren(node); cap.innerHTML = fig?.querySelector('figcaption')?.innerHTML || ''; box.showModal(); if (node.play) node.play().catch(() => {}); };
+    document.querySelectorAll('a.print').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const img = new Image(); img.src = a.href; img.alt = a.querySelector('img')?.alt || '';
+      open(img, a.closest('figure'));
+    }));
+    document.querySelectorAll('[data-loop] .print').forEach((p) => {
+      const src = p.querySelector('video'), b = document.createElement('button');
+      b.type = 'button'; b.className = 'frame-open'; b.setAttribute('aria-label', 'Ver video en grande');
+      b.addEventListener('click', () => {
+        const v = document.createElement('video');
+        Object.assign(v, { src: src.currentSrc || src.src, poster: src.poster, controls: true, loop: true, playsInline: true });
+        v.setAttribute('aria-label', src.getAttribute('aria-label'));
+        open(v, p.closest('figure'));
+      });
+      p.querySelector('[data-loop-toggle]').before(b);
+    });
+    box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+    // Mobile menu closes once a link is chosen, so the smooth scroll is visible.
+    document.querySelectorAll('.nav__menu a').forEach((a) => a.addEventListener('click', () => a.closest('details').open = false));
+    box.addEventListener('close', () => { if (!box.open) media.replaceChildren(); });
+
+    // Videos: play only while on screen, never under reduced motion, with a visible pause button.
+    document.querySelectorAll('[data-loop]').forEach((el) => {
+      const v = el.querySelector('video'), btn = el.querySelector('[data-loop-toggle]');
+      v.removeAttribute('controls');
+      const s = { seen: false, held: matchMedia('(prefers-reduced-motion: reduce)').matches };
+      const sync = () => {
+        if (s.seen && !s.held) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+        btn.textContent = s.held ? 'Reproducir' : 'Pausa';
+      };
+      btn.addEventListener('click', () => { s.held = !s.held; sync(); });
+      new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }, { threshold: 0.25 }).observe(el);
+    });
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
